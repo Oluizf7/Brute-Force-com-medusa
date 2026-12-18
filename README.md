@@ -10,14 +10,19 @@ a rede foi configurada manualmente sendo o ponto de encontro delas a placa de re
 - Metasploitable 2: Ficou no ```bash IP 192.168.10.2 ```
   
 ## configuraçao e processo.
-ao configurar tudo no virtual box inicie ambas as maquinas, primeiramente abri a Metasploitable 2 usei
+Ao configurar tudo no virtual box inicie ambas as maquinas.
+primeiramente abri a Metasploitable 2, usei o comando abaixo para configurar o IP.
 ```bash
 sudo ifconfig eth0 192.168.10.2 netmask 255.255.255.0 up
 ```
-para configurar a rede.
-No kali linux usei **sudo ip link set eth0 up sudo ip addr add 192.168.10.1/24 dev eth0 ip a** para configurar a rede e usei **ping -c 3 192.168.10.2** para sincronizar com a 
-maquina que eu iria tacar.
-
+No kali linux usei para adicionar o IP na maquina.
+```bash
+sudo ip link set eth0 up sudo ip addr add 192.168.10.1/24 dev eth0 ip a
+``` 
+usei para sincronizar com a maquina que iria atacar.
+```bash
+ping -c 3 192.168.10.2
+```
 ## **Processo de FORÇA BRUTA **
 primeiro defini quais seriam as metricas que ele usaria de usuario **echo -e "user\nmsfadmin\nadmin\nroot" > users.txt**.
 depois defini a metrica para  a senha **echo -e "123456\nmsfadmin\nadmin\nroot" > pass.txt**.
