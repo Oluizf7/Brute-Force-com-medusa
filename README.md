@@ -39,18 +39,17 @@ medusa -h 192.168.10.2 -U users.txt -P pass.txt -M http -m PAGE: '/dvwa/login.ph
 depois testo a senha especialmente a primeira que der certo e entro no servidor.
 
 ## MEDIDA DE PREVENÇÃO
--Criar senhas fortes (caracteres especiais, letras maiusculas, numeros).
--aultenticação multifatores.
--bloquei temporarios por varias tentativas.
--monitoramento de acessos.
+- Criar senhas fortes (caracteres especiais, letras maiusculas, numeros).
+- Aultenticação multifatores.
+- Bloquei temporarios por varias tentativas.
+- Monitoramento de acessos.
 
 ## Dificuldades 
-tive dificuldade em sincronizar as duas maquinas por que mesmo colocando como hostdy ela nao estavam ficando no mesmo sistema, tive que criar uma conexão interna para elas ]
-poderem se achar e dar continuidade nas atividades
+Tive dificuldade em sincronizar as duas máquinas por que mesmo colocando como host ela não estavam ficando no mesmo IP, tive que criar uma conexão interna para as redes 
+poderem se achar e dar continuidade nas atividades.
 
-## **CONCLUSÃO**
-Com essas aulas aprendi que muita das vezes nso deixamos muito a desejar na nossas senhar e pode seer algo perigoso.
-O lab mostrou na prática como ataques de brute force funcionam e porque medidas simples como lockout e senhas fortes fazem diferença.
+## CONCLUSÃO
+O laboratorio mostrou na prática como ataques de brute force funcionam e porque medidas simples como lockout e senhas fortes fazem diferença.
 
 ## REFERENCIAS
 - Kali Linux
