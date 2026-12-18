@@ -6,12 +6,14 @@ maquina vulneravel porém em um ambiente controlado.
 ## Montando o ambiente. 
 configurei o Virtual Box com o Kali linux como minha centra para atacar e o Metasploitable 2 como servidor vuneravel a ser atacado.
 a rede foi configurada manualmente sendo o ponto de encontro delas a placa de rede da minha maquina.
-- Kali Linux: Ficou no IP 192.168.10.1 
-- Metasploitable 2: Ficou no IP 192.168.10.2
+- Kali Linux: Ficou no ```bash IP 192.168.10.1 ```
+- Metasploitable 2: Ficou no ```bash IP 192.168.10.2 ```
   
 ## configuraçao e processo.
 ao configurar tudo no virtual box inicie ambas as maquinas, primeiramente abri a Metasploitable 2 usei
-```bash  sudo ifconfig eth0 192.168.10.2 netmask 255.255.255.0 up ```
+```bash
+sudo ifconfig eth0 192.168.10.2 netmask 255.255.255.0 up
+```
 para configurar a rede.
 No kali linux usei **sudo ip link set eth0 up sudo ip addr add 192.168.10.1/24 dev eth0 ip a** para configurar a rede e usei **ping -c 3 192.168.10.2** para sincronizar com a 
 maquina que eu iria tacar.
