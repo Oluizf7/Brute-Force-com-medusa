@@ -37,8 +37,8 @@ Com essas aulas aprendi que muita das vezes nso deixamos muito a desejar na noss
 O lab mostrou na prática como ataques de brute force funcionam e porque medidas simples como lockout e senhas fortes fazem diferença.
 
 ## REFERENCIAS
--Kali Linux
--Medusa
--DVWA
--Nmap
--Documentação do GitHub
+- Kali Linux
+- Medusa
+- DVWA
+- Nmap
+- Documentação do GitHub
