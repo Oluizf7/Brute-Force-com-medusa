@@ -1,10 +1,10 @@
 # Brute-Force-com-medusa
 ## introdução
-esse projeto e um dos desafios proposto do curso de cibersegurança proposto da DIO com o Santander. ele pediu que fosse feito um ataque de força bruta em uma maquina 
-vulneravel que foi usada como rede. 
+Esse projeto e um dos desafios proposto do curso de cibersegurança proposto pela DIO em parceria com o  Santander. ele pediu que fosse feito um ataque de força bruta em uma 
+maquina vulneravel porém em um ambiente controlado. 
 
 ## Montando o ambiente. 
-configurei o Virtual Box com o Kali linux como minha centra para atacar e o Metasploitable 2 como servidor a ser atacado.
+configurei o Virtual Box com o Kali linux como minha centra para atacar e o Metasploitable 2 como servidor vuneravel a ser atacado.
 a rede foi configurada manualmente sendo o ponto de encontro delas a placa de rede da minha maquina.
 - Kali Linux: Ficou no IP 192.168.10.1 
 - Metasploitable 2: Ficou no IP 192.168.10.2
